@@ -1,16 +1,16 @@
 environment_rg = {
   "rg1" = {
-    rg_name     = "gudu_rg"
+    rg_name     = "project1_rg"
     rg_location = "Central India"
   }
 }
 environment_nsg = {
   "nsg1" = {
-    nsg_name = "gudu_nsg"
+    nsg_name = "my_nsg"
     location = "Central India"
-    rg_name  = "gudu_rg"
+    rg_name  = "project1_rg"
     tag = {
-      creator = "gudu"
+      creator = "Rabi Khuntia"
       date    = "02-12-2026"
     }
     s_rule = {
@@ -30,54 +30,54 @@ environment_nsg = {
 }
 environment_vnet = {
   "vnet1" = {
-    vnet_name     = "gudu_vnet"
+    vnet_name     = "my_vnet"
     vnet_location = "Central India"
-    rg_name       = "gudu_rg"
+    rg_name       = "project1_rg"
     address_space = ["10.0.0.0/16"]
   }
 }
 environment_subnet = {
   "subnet1" = {
-    subnet_name      = "gudu_subnet"
-    rg_name          = "gudu_rg"
-    vnet_name        = "gudu_vnet"
+    subnet_name      = "my_subnet"
+    rg_name          = "project1_rg"
+    vnet_name        = "my_vnet"
     address_prefixes = ["10.0.1.0/24"]
   }
 }
 environment_pip = {
   "pip1" = {
-    pip_name          = "gudu_pip"
-    rg_name           = "gudu_rg"
+    pip_name          = "my_pip"
+    rg_name           = "project1_rg"
     pip_location      = "Central India"
     allocation_method = "Static"
     tag = {
-      creator = "gudu"
+      creator = "Rabi Khuntia"
       date    = "02-12-2026"
     }
   }
 }
 environment_nic = {
   "nic1" = {
-    nic_name     = "gudu_nic"
+    nic_name     = "my_nic"
     nic_location = "Central India"
-    rg_name      = "gudu_rg"
-    subnet_name  = "gudu_subnet"
-    vnet_name    = "gudu_vnet"
-    pip_name     = "gudu_pip"
+    rg_name      = "project1_rg"
+    subnet_name  = "my_subnet"
+    vnet_name    = "my_vnet"
+    pip_name     = "my_pip"
     ip_config = {
       "ip1" = {
-        ip_config_name                = "gudu_ipconfig"
+        ip_config_name                = "my_ipconfig"
         private_ip_address_allocation = "Dynamic"
       }
     }
-    nsg_name = "gudu_nsg"
+    nsg_name = "my_nsg"
   }
 }
 environment_vm = {
   "myvm1" = {
-    vm_name              = "gudu-vm"
+    vm_name              = "my-vm"
     vm_location          = "Central India"
-    rg_name              = "gudu_rg"
+    rg_name              = "project1_rg"
     vm_size              = "Standard_D2s_v5"
     admin_username       = "rkrabi20"
     admin_password       = "Gudu@12345"
@@ -87,7 +87,7 @@ environment_vm = {
     offer                = "0001-com-ubuntu-server-jammy"
     sku                  = "22_04-lts"
     version              = "latest"
-    nic_name             = "gudu_nic"
+    nic_name             = "my_nic"
   }
 }
 
